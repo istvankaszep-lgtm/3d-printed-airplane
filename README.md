@@ -4,6 +4,5 @@ Hello' im making a 3d model of a airplane. I made this bc of hackclub half life 
 and also
 # 
 then put them into the onshape.com (cad).
-<img width="1920" height="974" alt="_ aeroplane  C__Users_istva_Documents_blender_aeroplane blend  - Blender 5 2 2 LTS 2026  10  18  20_49_11" src="https://github.com/user-attachments/assets/3f9027ba-0151-4b87-9c55-db5e4195fd8e" />
-
-<img width="1920" height="974" alt="_ aeroplane  C__Users_istva_Documents_blender_aeroplane blend  - Blender 5 2 2 LTS 2026  10  18  20_49_11" src="https://github.com/user-attachments/assets/3f9027ba-0151-4b87-9c55-db5e4195fd8e" />
+<img width="4080" height="1836" alt="IMG_20261128_174547" src="https://github.com/user-attachments/assets/e8723aca-9ce6-4643-95a2-e35601028cd7" />
+<img width="4080" height="1836" alt="IMG_20261128_174537" src="https://github.com/user-attachments/assets/f9f91d75-8261-4ca2-b570-6e6c35bef202" />
